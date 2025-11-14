@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Davantech - Figma Layout</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', Arial, sans-serif;
+      background: #ffffff;
+      color: #333;
+    }
+
+    /* ================= HEADER ================= */
+    header {
+      width: 100%;
+      background: #ffffff;
+      border-bottom: 1px solid #e5e5e5;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 40px;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .header-left img {
+      height: 45px;
+    }
+
+    .search-bar input {
+      padding: 10px 15px;
+      border-radius: 25px;
+      border: 1px solid #ccc;
+      width: 260px;
+      outline: none;
+    }
+
+    nav a {
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: 600;
+      color: #000;
+    }
+
+    nav a:hover {
+      color: #ff6600;
+    }
+
+    .btn-orange {
+      background: #ff6600;
+      color: #fff;
+      display: inline-block;
+      border: none;
+      padding: 10px 25px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* ================= HERO / BANNER ================= */
+    .hero {
+      width: 100%;
+      background: #f2f2f2;
+      padding: 40px 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .hero-text {
+      max-width: 50%;
+    }
+
+    .hero-text h1 {
+      font-size: 40px;
+      font-weight: 800;
+    }
+
+    .hero-text p {
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+
+    .hero img {
+      width: 420px;
+      border-radius: 12px;
+    }
+
+    /* ================= BRAND BUTTONS ================= */
+    .brand-buttons {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .brand-btn {
+      padding: 12px 40px;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      font-size: 16px;
+    }
+
+    .samsung {
+      background: #1d4ed8;
+      color: white;
+    }
+
+    .xiaomi {
+      background: #ff6a00;
+      color: white;
+    }
+
+    .apple {
+      background: #d1d5db;
+      color: black;
+    }
+
+    /* ================= CARD GRID GENERAL ================= */
+    section {
+      padding: 40px 60px;
+    }
+
+    .section-title {
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      border: 1px solid #ddd;
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    /* ================= LAS MEJORES MARCAS ================= */
+    .best-brands {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .best-brands img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    /* ================= OPINIONES ================= */
+    .opinion {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid #ddd;
+    }
+
+    /* ================= FOOTER ================= */
+    footer {
+      background: #fff;
+      border-top: 1px solid #ddd;
+      padding: 20px;
+      text-align: center;
+    }
+
+    footer img {
+      height: 45px;
+    }
+
+    footer p {
+      color: #777;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ================= HEADER ================= -->
+  <header>
+    <div class="header-left">
+      <img src="https://via.placeholder.com/140x45?text=DAVANTECH" alt="Logo" />
+      <div class="search-bar">
+        <input type="text" placeholder="Buscar productos..." />
+      </div>
+    </div>
+
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="sobre.html">Sobre Nosotros</a>
+      <a href="carrito.html" class="btn-orange">Carrito</a>
+    </nav>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Samsung S25 Ultra</h1>
+      <p>
+        El Samsung Galaxy S25 Ultra es el modelo insignia de la serie S de 2025,
+        lanzado en enero de ese mismo año. Destaca por su hardware potente y un
+        sistema de cámaras avanzado impulsado por IA.
+      </p>
+      <button class="btn-orange">Comprar ahora</button>
+    </div>
+    <img src="imagenes/samsung2514.jpg" alt="Samsung S25 Ultra" />
+  </section>
+
+  <!-- ================= BRAND BUTTONS ================= -->
+  <div class="brand-buttons">
+    <button class="brand-btn samsung">SAMSUNG</button>
+    <button class="brand-btn xiaomi">XIAOMI</button>
+    <button class="brand-btn apple">APPLE</button>
+  </div>
+
+  <!-- ================= CONOCE LA BESTIA COREANA ================= -->
+  <section>
+    <h2 class="section-title">Conoce la bestia coreana</h2>
+
+    <div class="card-grid">
+      <div class="card">
+        <img src="imagenes/snapdragon-8-elite2.webp" />
+        <div class="card-content">
+          <h3>Snapdragon Elite</h3>
+          <p>La mayor potencia vista en un smartphone.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="imagenes/oneui.webp" />
+        <div class="card-content">
+          <h3>Siente como en casa</h3>
+          <p>OneUI + Android 16 para la mejor experiencia.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="imagenes/ia.jpeg" />
+        <div class="card-content">
+          <h3>La mejor IA del mercado</h3>
+          <p>Galaxy AI te ofrece el máximo potencial del S25.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LAS MEJORES MARCAS ================= -->
+  <section>
+    <h2 class="section-title">Las Mejores Marcas</h2>
+
+    <div class="best-brands">
+      <div>
+        <h3>Samsung</h3>
+        <p>Multinacional surcoreana destacada por su amplia gama de productos electrónicos y su innovación en pantallas
+          y móviles.</p>
+
+        <h3>Xiaomi</h3>
+        <p>Marca china reconocida por ofrecer tecnología innovadora y de buena calidad a precios competitivos.</p>
+
+        <h3>Apple</h3>
+        <p>Empresa estadounidense líder en diseño, innovación y ecosistema premium de dispositivos y servicios.</p>
+
+        <button class="btn-orange" style="margin-top: 10px;" onclick="window.location.href='./catalogo.html'">Ver Catálogo</button>
+      </div>
+
+      <img src="imagenes/comparativa.webp" />
+    </div>
+  </section>
+
+  <!-- ================= OPINIONES ================= -->
+  <section>
+    <h2 class="section-title">Opiniones</h2>
+    <div class="card-grid">
+      <div class="opinion">
+        <p>“Excelente, todo correcto y envío puntual.”</p>
+        <strong>- Usuario 1</strong>
+      </div>
+      <div class="opinion">
+        <p>“Todo al mejor precio.”</p>
+        <strong>- Usuario 2</strong>
+      </div>
+      <div class="opinion">
+        <p>“Encantado con el servicio, 10/10.”</p>
+        <strong>- Usuario 3</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <img src="https://via.placeholder.com/140x45?text=DAVANTECH" />
+    <p>© 2025 Davantech. Todos los derechos reservados.</p>
+  </footer>
+</body>
+
+</html>
